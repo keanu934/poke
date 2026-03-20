@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Duck Showdown Multiplayer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>🦆 Duck Showdown</h1>
+    <h2 id="winner"></h2>
+
+    <div class="duck">
+      <h2 id="enemyName">Opponent</h2>
+      <img src="duck.webp" class="duck-img" />
+      HP: <span id="enemyHP">100</span>
+      <div class="health-bar" id="enemyBar"></div>
+    </div>
+
+    <div class="duck">
+      <h2 id="playerName">You</h2>
+      <img src="duck.webp" class="duck-img" />
+      HP: <span id="playerHP">100</span>
+      <div class="health-bar" id="playerBar"></div>
+    </div>
+
+    <div id="turnText">Connecting...</div>
+
+    <div class="controls">
+      <button onclick="playerAttack()">Attack</button>
+      <button id="specialBtn" onclick="specialMove()">Special</button>
+      <button onclick="defend()">Defend</button>
+    </div>
+
+    <!-- ✅ NEW WRAPPER -->
+    <div id="logContainer">
+      <h3>Battle Log</h3>
+      <div id="log"></div>
+    </div>
+
+    <audio
+      id="hitSound"
+      src="https://www.myinstants.com/media/sounds/punch.mp3"
+    ></audio>
+    <audio
+      id="faintSound"
+      src="https://www.myinstants.com/media/sounds/vine-boom.mp3"
+    ></audio>
+    <audio id="battleMusic" src="gladboss.mp3" loop></audio>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="battle.js"></script>
+  </body>
+</html>

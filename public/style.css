@@ -1,0 +1,81 @@
+body {
+  font-family: Arial;
+  color: white;
+  text-align: center;
+  margin: 0;
+  height: 100vh;
+
+  background: linear-gradient(
+    to bottom,
+    #87ceeb 0%,
+    #87ceeb 60%,
+    #3cb371 60%,
+    #2e8b57 100%
+  );
+}
+
+.duck {
+  border: 2px solid white;
+  padding: 15px;
+  width: 300px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.65);
+  position: absolute;
+}
+
+.duck:first-of-type {
+  top: 40px;
+  right: 40px;
+}
+
+.duck:nth-of-type(2) {
+  bottom: 40px;
+  left: 40px;
+}
+
+.duck-img {
+  width: 120px;
+  display: block;
+  margin: 10px auto;
+}
+
+.health-bar {
+  height: 20px;
+  background: linear-gradient(to right, lime, yellow, red);
+  margin-top: 5px;
+}
+
+/* ✅ NEW CLEAN LOG UI */
+#logContainer {
+  position: absolute;
+  top: 50%;
+  left: 40px;
+  transform: translateY(-50%);
+  width: 300px;
+  background: black;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+#logContainer h3 {
+  margin: 0 0 5px 0;
+  text-align: center;
+}
+
+#log {
+  height: 130px;
+  overflow-y: auto;
+  font-family: monospace;
+}
+
+/* turn text */
+#turnText {
+  position: absolute;
+  bottom: 120px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: black;
+  padding: 10px;
+  border-radius: 10px;
+}
